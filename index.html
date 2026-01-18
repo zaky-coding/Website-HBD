@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+content="width=device-width, initial-scale=1.0">
+    <title>HBD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://plus.unsplash.com/premium_photo-1661878091370-4ccb8763756a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1032);background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+;"class="flex justify-center h-screen items-center"
+>
+<div class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-lg shadow-blue-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80"
+id="kartu"
+>
+    <h1 class="text-3xl font-bold">Happy Birthday</h1>
+    <h2 class="text-4xl text-blue-500 font-bold animate__animated animate__pulse animate__infinite">Fatima/Lala</h2>
+    <h3 class="text-1xl">2008-2026</h3>
+    <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada animate__infinite" onclick="ubahkartu()">Klik Disini!!
+    </button>
+</div>
+<audio id="lagu" src="mask.mp3"></audio>
+<script>
+    document.body.addEventListener('click', function() {
+    document.getElementById('lagu').play();
+    }, { one: true });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 },
+    });
+    let kartu = document.getElementById("kartu");
+    function ubahkartu() {
+        kartu.innerHTML = ` <h1 class="font-semiBold text-wrap animate__animated animate__zoomIn"> 🎉 Selamat Ulang Tahun! 🎉
+        Semoga di hari istimewa ini kamu diberi umur panjang, kesehatan, dan kebahagiaan yang tidak pernah habis. Semoga setiap langkahmu dipenuhi keberkahan dan semua impianmu satu per satu menjadi nyata. 🌸✨ Aminn... </h1>
+     <h2 class="mt-3 animate__animated animate__fadeIn">
+        - Dari : A Zaky M -
+    </h2>
+    <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada animate__infinite" onclick="halamanbaru()">Lanjut!!
+    </button>
+     `;
+    }
+    function halamanbaru() {
+        let kartu = document.getElementById("kartu");
+        kartu.innerHTML = ` <h1 class="text-3xl">Galeri</h1>
+        <div class="grid grid-cols-2 gap-4 mt-5">
+            <img src="iwak.jpg" class="w-full rounded-lg shadow-lg">
+            <img src="foto.jpg" class="w-full rounded-lg shadow-lg">
+            <img src="lala.jpg" class="w-full rounded-lg shadow-lg">
+            <img src="gambar.jpg" class="w-full rounded-lg shadow-lg">
+            <img src="image.jpg" class="w-full rounded-lg shadow-lg">
+            <img src="photo.jpg" class="w-full rounded-lg shadow-lg">
+        </div>
+        <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada animate__infinite" onclick="refresh()">Kembali
+    </button>
+     `;
+    }
+    function refresh() {
+        location.reload();
+    }
+</script>
+</body>
+</html>
